@@ -1,1 +1,0 @@
-https://github.com/SZucchini/unsupervised-fine-tuning-pose3d-for-sports/assets/78769319/89ff6889-dd30-4b05-86fa-f4865c2e32be
